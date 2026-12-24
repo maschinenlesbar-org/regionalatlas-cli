@@ -173,6 +173,6 @@ indicator never reaches the server. See the injection-guard section in
 
 ## Licence
 
-Code is dual-licensed **AGPL-3.0-or-later OR commercial** — see
+Code is licensed under **AGPL-3.0-or-later** — see
 [LICENSING.md](LICENSING.md). No external code contributions are accepted (see
 [CONTRIBUTING.md](CONTRIBUTING.md)); bug reports and AGPL forks are welcome.

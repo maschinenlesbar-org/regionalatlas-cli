@@ -159,7 +159,7 @@ comparison of the same level ask the data host once. The CLI's
 
 ## Licence
 
-Code: AGPL-3.0-or-later or commercial
+Code: AGPL-3.0-or-later
 ([LICENSING.md](https://github.com/maschinenlesbar-org/regionalatlas-cli/blob/main/LICENSING.md)).
 Data: © Statistische Ämter des Bundes und der Länder, under the
 [Datenlizenz Deutschland – Namensnennung 2.0](https://www.govdata.de/dl-de/by-2-0) (dl-de/by-2-0):
