@@ -1,0 +1,16 @@
+{
+  "repo": "regionalatlas-cli",
+  "bin": "regionalatlas",
+  "example": "regionalatlas indicators --search bevölkerung",
+  "documents": "statistikportal.de",
+  "de": {
+    "title": "Kennzahlen der Regionen",
+    "by": "Statistische Ämter",
+    "text": "`regionalatlas` liefert die Kennzahlen des Regionalatlas Deutschland für Länder, Regierungsbezirke, Kreise und Gemeinden."
+  },
+  "en": {
+    "title": "Indicators for the regions",
+    "by": "Statistical offices",
+    "text": "`regionalatlas` returns the indicators of the Regionalatlas Deutschland for states, administrative regions, districts and municipalities."
+  }
+}
